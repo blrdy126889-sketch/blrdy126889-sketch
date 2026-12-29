@@ -20,31 +20,21 @@
 
 ### 02 / 作品选页
 
-<sub>一个关心人如何被理解，一个关心信息如何被找到。</sub>
+<sub>像翻阅一本仍在写的作品集。画面会自己翻页；目录里有每个项目的入口。</sub>
 
-<br />
+<!-- projects:start -->
 
-<a href="https://github.com/blrdy126889-sketch/mindhaven"><img src="./mindhaven-v2.png" alt="心栖地：手工纸日记、红线与一朵压花" width="100%" /></a>
+<img src="./projects-carousel.svg" alt="自动滑动的项目画廊：心栖地 · MindHaven、制度文档智能检索与问答" width="100%" />
 
-<sub>01 / 给情绪留一页</sub>
+<sub>作品目录 / 02 件 · 点击标题进入仓库</sub>
 
-**心栖地 · MindHaven**　[阅读项目 ↗](https://github.com/blrdy126889-sketch/mindhaven)
+**01**　[心栖地 · MindHaven](https://github.com/blrdy126889-sketch/mindhaven) · 给情绪留一页<br />
+<sub>情绪日记、历史记忆检索与 CBT 式提问，让一次对话与过去产生联系。</sub>
 
-情绪日记记下当下，RAG 从历史记录里找回有关的片段，CBT 式提问帮助重新审视想法。这个项目尝试让一次对话与过去产生联系。
+**02**　[制度文档智能检索与问答](https://github.com/blrdy126889-sketch/Smart-Search-and-Q-A-for-System-Documents) · 让答案有来处<br />
+<sub>关键词与语义双路检索，流式回答附上来源，读者可回到文档原文。</sub>
 
-<sub>Vue 3　/　Spring Boot　/　RAG</sub>
-
-<br />
-
-<a href="https://github.com/blrdy126889-sketch/Smart-Search-and-Q-A-for-System-Documents"><img src="./document-search-v2.png" alt="制度文档检索：层叠档案纸与指向来源的红线" width="100%" /></a>
-
-<sub>02 / 让答案有来处</sub>
-
-**制度文档智能检索与问答**　[阅读项目 ↗](https://github.com/blrdy126889-sketch/Smart-Search-and-Q-A-for-System-Documents)
-
-系统解析 TXT、Word 和 PDF，以关键词与语义双路检索找到相关片段；流式回答附上来源，读者可以沿引用回到文档原文。
-
-<sub>Vue 3　/　Spring Boot　/　BM25 + 向量检索</sub>
+<!-- projects:end -->
 
 ### 03 / 我的工具箱
 
