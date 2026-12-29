@@ -8,14 +8,6 @@
   <samp>计算机专业学生 · 在逻辑与想象之间，认真做一些有温度的东西</samp>
 </p>
 
-<p align="center">
-  <a href="https://github.com/blrdy126889-sketch?tab=repositories">作品集</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/blrdy126889-sketch?tab=overview">最近的足迹</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/blrdy126889-sketch/mindhaven">心栖地</a>
-</p>
-
 ---
 
 ### 01 / 关于我
@@ -26,12 +18,33 @@
 
 > 把好奇心写成代码，把代码慢慢写成作品。
 
-### 02 / 正在写的几页
+### 02 / 作品选页
 
-| 项目 | 一句话 | 我在探索 |
-| :--- | :--- | :--- |
-| [心栖地 · MindHaven](https://github.com/blrdy126889-sketch/mindhaven) | 结合 CBT 思路与 RAG 的心理健康管理平台 | AI 如何更细致地回应人的需要 |
-| [制度文档智能检索与问答](https://github.com/blrdy126889-sketch/Smart-Search-and-Q-A-for-System-Documents) | 面向制度文档的检索与问答系统 | 让信息更容易被找到、被理解 |
+<sub>一个关心人如何被理解，一个关心信息如何被找到。</sub>
+
+<br />
+
+<a href="https://github.com/blrdy126889-sketch/mindhaven"><img src="./mindhaven-v2.png" alt="心栖地：手工纸日记、红线与一朵压花" width="100%" /></a>
+
+<sub>01 / 给情绪留一页</sub>
+
+**心栖地 · MindHaven**　[阅读项目 ↗](https://github.com/blrdy126889-sketch/mindhaven)
+
+情绪日记记下当下，RAG 从历史记录里找回有关的片段，CBT 式提问帮助重新审视想法。这个项目尝试让一次对话与过去产生联系。
+
+<sub>Vue 3　/　Spring Boot　/　RAG</sub>
+
+<br />
+
+<a href="https://github.com/blrdy126889-sketch/Smart-Search-and-Q-A-for-System-Documents"><img src="./document-search-v2.png" alt="制度文档检索：层叠档案纸与指向来源的红线" width="100%" /></a>
+
+<sub>02 / 让答案有来处</sub>
+
+**制度文档智能检索与问答**　[阅读项目 ↗](https://github.com/blrdy126889-sketch/Smart-Search-and-Q-A-for-System-Documents)
+
+系统解析 TXT、Word 和 PDF，以关键词与语义双路检索找到相关片段；流式回答附上来源，读者可以沿引用回到文档原文。
+
+<sub>Vue 3　/　Spring Boot　/　BM25 + 向量检索</sub>
 
 ### 03 / 我的工具箱
 
