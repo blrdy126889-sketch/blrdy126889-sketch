@@ -2,27 +2,33 @@
   <img src="./cover.svg" alt="BlrDy · a small atlas of ideas" width="100%" />
 </div>
 
-## 在逻辑与想象之间，认真做一些有温度的东西
+<br />
 
-我写过给情绪留出口的产品，也写过帮信息找到路的系统。一个偏向人，一个偏向秩序；我喜欢它们在代码里相遇。
+<p align="center"><samp>在逻辑与想象之间，认真做一些有温度的东西</samp></p>
 
-最近的兴趣落在 **AI 应用、信息检索与有表达欲的产品设计**。比起把技术名词排成一整面墙，我更想让作品说明：我怎样观察问题，又怎样尝试回答它。
-
-<sub>Java · Spring Boot · Python · Spring AI · RAG · Milvus</sub>
-
-[技术随笔 · CSDN](https://blog.csdn.net/2403_82491400?type=blog)　/　[个人网站 · 筹备中](#个人网站)
+<p align="center">
+  <a href="#作品选页">作品集</a>　·　
+  <a href="https://blog.csdn.net/2403_82491400?type=blog">技术随笔</a>　·　
+  <a href="https://github.com/blrdy126889-sketch/mindhaven">心栖地</a>　·　
+  <a href="#个人网站">个人网站</a>
+</p>
 
 ---
 
-### 作品选页
+我写过给情绪留出口的产品，也写过帮信息找到路的系统。一个偏向人，一个偏向秩序；我喜欢它们在代码里相遇。
 
-<sub>从身体、情绪到信息，三种不同的交互问题。</sub>
+### 作品选页
 
 <!-- projects:start -->
 
-<p><a href="https://github.com/blrdy126889-sketch/Motion-Controlled-Quiz-System"><picture><source media="(max-width: 600px)" srcset="./project-01-mobile.svg" /><img src="./project-01.svg" width="100%" alt="体感答题 · Motion Quiz：让身体动作成为输入。姿势识别关键点示意图。" /></picture></a></p>
+<sub>01 / 不只用键盘回答</sub>
 
-摄像头识别用户录入的姿势，用动作完成选项选择与答题；Flask 后端管理题库、成绩与用户。 [阅读项目 ↗](https://github.com/blrdy126889-sketch/Motion-Controlled-Quiz-System)<br />
+#### [体感答题 · Motion Quiz ↗](https://github.com/blrdy126889-sketch/Motion-Controlled-Quiz-System)
+
+让身体动作成为输入。摄像头识别用户录入的姿势，用动作完成选项选择与答题；Flask 后端管理题库、成绩与用户。
+
+<p><a href="https://github.com/blrdy126889-sketch/Motion-Controlled-Quiz-System"><img src="./motion-quiz-art.png" width="100%" alt="一只手以连续动作伸向四张抽象答题卡，细线标记动作轨迹" /></a></p>
+
 <sub>MediaPipe · JavaScript · Python · Flask</sub>
 
 ---

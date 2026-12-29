@@ -5,7 +5,8 @@
     "eyebrow": "不只用键盘回答",
     "caption": "让身体动作成为输入",
     "featured": true,
-    "visual": "pose",
+    "visual": "motion-quiz-art.png",
+    "visualAlt": "一只手以连续动作伸向四张抽象答题卡，细线标记动作轨迹",
     "url": "https://github.com/blrdy126889-sketch/Motion-Controlled-Quiz-System",
     "description": "摄像头识别用户录入的姿势，用动作完成选项选择与答题；Flask 后端管理题库、成绩与用户。",
     "stack": "MediaPipe · JavaScript · Python · Flask"
