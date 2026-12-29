@@ -1,56 +1,36 @@
-<div align="center">
-  <img src="./cover.svg" alt="BlrDy · a small atlas of ideas" width="100%" />
-</div>
+<img src="./cover.svg" alt="BlrDy · a small atlas of ideas" width="100%" />
 
-<br />
+### 你好，我是 BlrDy。
 
-<p align="center">
-  <samp>计算机专业学生 · 在逻辑与想象之间，认真做一些有温度的东西</samp>
-</p>
+计算机专业学生。喜欢把模糊的问题想清楚，再把它做成可以被人使用的东西。
 
----
+我关心情绪如何被认真回应，也关心信息如何被准确找到。现在沿着 **AI 应用、信息检索与产品体验** 这条线，一边写代码，一边留下自己的观察。
 
-### 01 / 关于我
+### 作品选页 <sub>Selected work</sub>
 
-我写过给情绪留出口的产品，也写过帮信息找到路的系统。一个偏向人，一个偏向秩序；我喜欢它们在代码里相遇。
-
-最近的兴趣落在 **AI 应用、信息检索与有表达欲的产品设计**。比起把技术名词排成一整面墙，我更想让作品说明：我怎样观察问题，又怎样尝试回答它。
-
-> 把好奇心写成代码，把代码慢慢写成作品。
-
-### 02 / 作品选页
-
-<sub>像翻阅一本仍在写的作品集。画面会自己翻页；目录里有每个项目的入口。</sub>
+两件已完成的探索：一个面向人的感受，一个面向信息的秩序。点击封面，可以读到项目的实现。
 
 <!-- projects:start -->
 
-<img src="./projects-carousel.svg" alt="自动滑动的项目画廊：心栖地 · MindHaven、制度文档智能检索与问答" width="100%" />
-
-<sub>作品目录 / 02 件 · 点击标题进入仓库</sub>
-
-**01**　[心栖地 · MindHaven](https://github.com/blrdy126889-sketch/mindhaven) · 给情绪留一页<br />
-<sub>情绪日记、历史记忆检索与 CBT 式提问，让一次对话与过去产生联系。</sub>
-
-**02**　[制度文档智能检索与问答](https://github.com/blrdy126889-sketch/Smart-Search-and-Q-A-for-System-Documents) · 让答案有来处<br />
-<sub>关键词与语义双路检索，流式回答附上来源，读者可回到文档原文。</sub>
+<p align="center">
+  <a href="https://github.com/blrdy126889-sketch/mindhaven"><img src="./project-01.svg" width="49%" alt="心栖地 · MindHaven：情绪日记、历史记忆检索与 CBT 式提问，让一次对话与过去产生联系。" /></a>
+  <a href="https://github.com/blrdy126889-sketch/Smart-Search-and-Q-A-for-System-Documents"><img src="./project-02.svg" width="49%" alt="制度文档智能检索与问答：关键词与语义双路检索，流式回答附上来源，读者可回到文档原文。" /></a>
+</p>
 
 <!-- projects:end -->
 
-### 03 / 我的工具箱
+### 此刻的工具与兴趣
 
-`Java` · `Vue` · `Spring Boot` · `RAG` · `信息检索`
+**构建**　Java · Spring Boot · Vue 3<br />
+**探索**　RAG · 信息检索 · 有表达欲的产品设计
 
-<sub>技术会变；把问题想清楚、把体验做好，是我想持续练习的事。</sub>
-
-### 04 / 留下的足迹
+### 访客簿 <sub>Visitor log</sub>
 
 <p>
   <a href="https://hits.sh/github.com/blrdy126889-sketch/"><img src="https://hits.sh/github.com/blrdy126889-sketch.svg?label=PAGE%20VIEWS&color=8b6f79&style=flat-square" alt="主页浏览次数与趋势" /></a>
   <a href="https://github.com/blrdy126889-sketch?tab=followers"><img src="https://img.shields.io/github/followers/blrdy126889-sketch?label=FOLLOWERS&style=flat-square&color=8b6f79" alt="GitHub 关注者数量" /></a>
 </p>
 
-<sub>点击访客徽章可看计数趋势；项目流量、独立访客与来源可在对应仓库的 Insights → Traffic 中查看。</sub>
+<sub>徽章记录主页浏览量。点击它查看趋势；仓库的独立访客与来源在 Insights → Traffic。</sub>
 
----
-
-<p align="center"><samp>未完待续，下一行见。 ✦</samp></p>
+<p align="right"><sub>BlrDy · 未完待续，下一行见。 ✦</sub></p>
