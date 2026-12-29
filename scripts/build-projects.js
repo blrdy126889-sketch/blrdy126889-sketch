@@ -42,10 +42,26 @@ for (const [index, project] of projects.entries()) {
 </svg>\n`;
   const coverName = `project-${project.number}.svg`;
   fs.writeFileSync(path.join(root, coverName), cover);
-  produced.push(coverName);
+  const mobileCover = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 390" role="img" aria-labelledby="title desc">
+  <title id="title">${xml(project.name)}</title>
+  <desc id="desc">${xml(project.description)}</desc>
+  <defs><clipPath id="card"><rect width="500" height="390" rx="8"/></clipPath></defs>
+  <g clip-path="url(#card)">
+    <rect width="500" height="390" fill="#eee8df"/>
+    <image x="0" y="0" width="500" height="240" preserveAspectRatio="xMidYMid slice" href="data:${mime};base64,${image}"/>
+    <path d="M0 240h500M24 365h452" stroke="#b8aa9e" stroke-width="1"/>
+    <text x="24" y="270" fill="#6e252e" font-family="Georgia, 'Noto Serif CJK SC', serif" font-size="17" letter-spacing="1">${xml(project.number)} / ${xml(project.eyebrow)}</text>
+    <text x="24" y="315" fill="#152532" font-family="Georgia, 'Noto Serif CJK SC', 'Songti SC', serif" font-size="31" font-weight="600">${xml(project.name)}</text>
+    <text x="24" y="347" fill="#5e5a57" font-family="Georgia, 'Noto Serif CJK SC', serif" font-size="19">${xml(project.caption)}</text>
+    <path d="M449 375h20m-8-8 8 8-8 8" fill="none" stroke="#6e252e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>\n`;
+  const mobileCoverName = `project-${project.number}-mobile.svg`;
+  fs.writeFileSync(path.join(root, mobileCoverName), mobileCover);
+  produced.push(coverName, mobileCoverName);
 }
 
-const card = p => `<a href="${html(p.url)}"><img src="./project-${html(p.number)}.svg" width="100%" alt="${html(p.name)}：${html(p.description)}" /></a>`;
+const card = p => `<a href="${html(p.url)}"><picture><source media="(max-width: 600px)" srcset="./project-${html(p.number)}-mobile.svg" /><img src="./project-${html(p.number)}.svg" width="100%" alt="${html(p.name)}：${html(p.description)}" /></picture></a>`;
 const rows = [];
 for (const p of projects.slice(0, 3)) rows.push(`<p>${card(p)}</p>`);
 const more = projects.slice(3);
