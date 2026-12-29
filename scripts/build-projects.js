@@ -22,19 +22,22 @@ for (const [index, project] of projects.entries()) {
   const mime = {'.png':'image/png','.jpg':'image/jpeg','.jpeg':'image/jpeg','.webp':'image/webp'}[path.extname(imagePath).toLowerCase()];
   if (!mime) throw new Error(`Unsupported image type: ${project.image}`);
   const image = fs.readFileSync(imagePath).toString('base64');
-  const cover = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 470" role="img" aria-labelledby="title desc">
+  const imageOnLeft = index % 2 === 0;
+  const imageX = imageOnLeft ? 0 : 510;
+  const textX = imageOnLeft ? 425 : 35;
+  const dividerX = imageOnLeft ? 390 : 510;
+  const cover = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 270" role="img" aria-labelledby="title desc">
   <title id="title">${xml(project.name)}</title>
   <desc id="desc">${xml(project.description)}</desc>
-  <defs><clipPath id="card"><rect width="500" height="470" rx="8"/></clipPath></defs>
+  <defs><clipPath id="card"><rect width="900" height="270" rx="8"/></clipPath></defs>
   <g clip-path="url(#card)">
-    <rect width="500" height="470" fill="#eee8df"/>
-    <image x="0" y="0" width="500" height="300" preserveAspectRatio="xMidYMid slice" href="data:${mime};base64,${image}"/>
-    <rect x="0" y="300" width="500" height="170" fill="#eee8df"/>
-    <path d="M0 300h500M25 443h450" stroke="#b8aa9e" stroke-width="1"/>
-    <text x="25" y="332" fill="#6e252e" font-family="Georgia, 'Noto Serif CJK SC', serif" font-size="17" letter-spacing="1">${xml(project.number)} / ${xml(project.eyebrow)}</text>
-    <text x="25" y="383" fill="#152532" font-family="Georgia, 'Noto Serif CJK SC', 'Songti SC', serif" font-size="29" font-weight="600">${xml(project.name)}</text>
-    <text x="25" y="415" fill="#5e5a57" font-family="Georgia, 'Noto Serif CJK SC', serif" font-size="18">${xml(project.caption)}</text>
-    <path d="M455 386h20m-8-8 8 8-8 8" fill="none" stroke="#6e252e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect width="900" height="270" fill="#eee8df"/>
+    <image x="${imageX}" y="0" width="390" height="270" preserveAspectRatio="xMidYMid slice" href="data:${mime};base64,${image}"/>
+    <path d="M${dividerX} 0v270M${textX} 225h430" stroke="#b8aa9e" stroke-width="1"/>
+    <text x="${textX}" y="55" fill="#6e252e" font-family="Georgia, 'Noto Serif CJK SC', serif" font-size="19" letter-spacing="1">${xml(project.number)} / ${xml(project.eyebrow)}</text>
+    <text x="${textX}" y="130" fill="#152532" font-family="Georgia, 'Noto Serif CJK SC', 'Songti SC', serif" font-size="36" font-weight="600">${xml(project.name)}</text>
+    <text x="${textX}" y="180" fill="#5e5a57" font-family="Georgia, 'Noto Serif CJK SC', serif" font-size="22">${xml(project.caption)}</text>
+    <path d="M${textX + 411} 244h20m-8-8 8 8-8 8" fill="none" stroke="#6e252e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
 </svg>\n`;
   const coverName = `project-${project.number}.svg`;
@@ -42,14 +45,12 @@ for (const [index, project] of projects.entries()) {
   produced.push(coverName);
 }
 
-const card = p => `<a href="${html(p.url)}"><img src="./project-${html(p.number)}.svg" width="49%" alt="${html(p.name)}：${html(p.description)}" /></a>`;
+const card = p => `<a href="${html(p.url)}"><img src="./project-${html(p.number)}.svg" width="100%" alt="${html(p.name)}：${html(p.description)}" /></a>`;
 const rows = [];
-for (let i = 0; i < Math.min(4, projects.length); i += 2) rows.push(`<p align="center">\n  ${projects.slice(i, i + 2).map(card).join('\n  ')}\n</p>`);
-const more = projects.slice(4);
+for (const p of projects.slice(0, 3)) rows.push(`<p>${card(p)}</p>`);
+const more = projects.slice(3);
 if (more.length) {
-  const moreRows = [];
-  for (let i = 0; i < more.length; i += 2) moreRows.push(`<p align="center">\n  ${more.slice(i, i + 2).map(card).join('\n  ')}\n</p>`);
-  rows.push(`<details>\n<summary>翻看更多作品 · ${more.length} 件</summary>\n\n${moreRows.join('\n\n')}\n</details>`);
+  rows.push(`<details>\n<summary>翻看更多作品 · ${more.length} 件</summary>\n\n${more.map(p => `<p>${card(p)}</p>`).join('\n\n')}\n</details>`);
 }
 const start = '<!-- projects:start -->';
 const end = '<!-- projects:end -->';

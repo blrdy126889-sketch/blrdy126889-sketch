@@ -12,10 +12,9 @@
 
 <!-- projects:start -->
 
-<p align="center">
-  <a href="https://github.com/blrdy126889-sketch/mindhaven"><img src="./project-01.svg" width="49%" alt="心栖地 · MindHaven：情绪日记、历史记忆检索与 CBT 式提问，让一次对话与过去产生联系。" /></a>
-  <a href="https://github.com/blrdy126889-sketch/Smart-Search-and-Q-A-for-System-Documents"><img src="./project-02.svg" width="49%" alt="制度文档智能检索与问答：关键词与语义双路检索，流式回答附上来源，读者可回到文档原文。" /></a>
-</p>
+<p><a href="https://github.com/blrdy126889-sketch/mindhaven"><img src="./project-01.svg" width="100%" alt="心栖地 · MindHaven：情绪日记、历史记忆检索与 CBT 式提问，让一次对话与过去产生联系。" /></a></p>
+
+<p><a href="https://github.com/blrdy126889-sketch/Smart-Search-and-Q-A-for-System-Documents"><img src="./project-02.svg" width="100%" alt="制度文档智能检索与问答：关键词与语义双路检索，流式回答附上来源，读者可回到文档原文。" /></a></p>
 
 <!-- projects:end -->
 
