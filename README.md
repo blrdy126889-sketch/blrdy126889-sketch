@@ -5,13 +5,13 @@
 <br />
 
 <p align="center">
-  <samp>计算机专业学生 · 在逻辑与想象之间，认真做一些有温度的东西</samp>
+  <samp>在逻辑与想象之间，认真做一些有温度的东西</samp>
 </p>
 
 <p align="center">
   <a href="https://github.com/blrdy126889-sketch?tab=repositories">作品集</a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/blrdy126889-sketch?tab=overview">最近的足迹</a>
+  <a href="https://blog.csdn.net/2403_82491400?type=blog">技术随笔</a>
   &nbsp;·&nbsp;
   <a href="https://github.com/blrdy126889-sketch/mindhaven">心栖地</a>
   &nbsp;·&nbsp;
@@ -28,6 +28,8 @@
 
 > 把好奇心写成代码，把代码慢慢写成作品。
 
+<sub>常用：Java · Spring Boot · Python · Spring AI · RAG · Milvus</sub>
+
 ### 02 / 正在写的几页
 
 <sub>一个关心人如何被理解，一个关心信息如何被找到。</sub>
@@ -37,7 +39,7 @@
 <p><a href="https://github.com/blrdy126889-sketch/mindhaven"><picture><source media="(max-width: 600px)" srcset="./project-01-mobile.svg" /><img src="./project-01.svg" width="100%" alt="心栖地 · MindHaven：情绪日记记下当下，RAG 从历史记录里找回有关的片段，CBT 式提问帮助重新审视想法。这个项目尝试让一次对话与过去产生联系。" /></picture></a></p>
 
 情绪日记记下当下，RAG 从历史记录里找回有关的片段，CBT 式提问帮助重新审视想法。这个项目尝试让一次对话与过去产生联系。 [阅读项目 ↗](https://github.com/blrdy126889-sketch/mindhaven)<br />
-<sub>Vue 3 · Spring Boot · RAG</sub>
+<sub>Spring Boot · RAG · Milvus · Redis · RabbitMQ</sub>
 
 <br />
 

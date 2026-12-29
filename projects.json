@@ -7,7 +7,7 @@
     "visual": "memory",
     "url": "https://github.com/blrdy126889-sketch/mindhaven",
     "description": "情绪日记记下当下，RAG 从历史记录里找回有关的片段，CBT 式提问帮助重新审视想法。这个项目尝试让一次对话与过去产生联系。",
-    "stack": "Vue 3 · Spring Boot · RAG"
+    "stack": "Spring Boot · RAG · Milvus · Redis · RabbitMQ"
   },
   {
     "number": "02",
