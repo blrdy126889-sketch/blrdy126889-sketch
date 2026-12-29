@@ -1,13 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 300" role="img" aria-labelledby="title desc">
-  <title id="title">心栖地 · MindHaven</title>
-  <desc id="desc">情绪日记记下当下，RAG 从历史记录里找回有关的片段，CBT 式提问帮助重新审视想法。这个项目尝试让一次对话与过去产生联系。</desc>
-  <rect width="500" height="300" rx="5" fill="#f4efe7"/>
-  <path d="M29 170h442" stroke="#c4b4aa"/>
-  <text x="29" y="47" fill="#8b6f79" font-family="Georgia,'Noto Sans CJK SC',serif" font-size="17" letter-spacing="1">01 / 给情绪留一页</text>
-  <text x="29" y="104" fill="#332f35" font-family="'Noto Serif CJK SC','Songti SC',Georgia,serif" font-size="32" font-weight="600">心栖地 · MindHaven</text>
-  <text x="29" y="145" fill="#6f6265" font-family="'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="18">让对话记得你的过去</text>
-  <path d="M36 222h336" stroke="#c4b4aa" stroke-width="2"/>
-      <path d="M204 222c39-31 64-31 104 0" fill="none" stroke="#8b6f79" stroke-width="2"/>
-      <circle cx="36" cy="222" r="7" fill="#332f35"/><text x="36" y="258" fill="#6f6265" font-family="'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="17" text-anchor="middle">记录</text><circle cx="204" cy="222" r="12" fill="#8b6f79"/><text x="204" y="258" fill="#6f6265" font-family="'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="17" text-anchor="middle">找回</text><circle cx="372" cy="222" r="7" fill="#332f35"/><text x="372" y="258" fill="#6f6265" font-family="'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="17" text-anchor="middle">对话</text>
-  <path d="M451 267h17m-7-7 7 7-7 7" fill="none" stroke="#8b6f79" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 410" role="img" aria-labelledby="title desc">
+  <title id="title">体感答题 · Motion Quiz</title>
+  <desc id="desc">让身体动作成为输入。画面包含用于说明姿势识别的关键点示意图。</desc>
+  <rect width="500" height="410" rx="6" fill="#f4efe7"/>
+  <path d="M24 126h452 M24 358h452" stroke="#c4b4aa"/>
+  <text x="28" y="48" fill="#8b6f79" font-family="Georgia,serif" font-size="15" letter-spacing="2">01 / SELECTED WORK</text>
+  <text x="28" y="99" fill="#332f35" font-family="'Noto Serif CJK SC','Songti SC',Georgia,serif" font-size="32" font-weight="600">体感答题 · Motion Quiz</text>
+  <!-- compact mobile layout -->
+  <g transform="translate(250 231) scale(1.02)">
+    <path d="M-100-80h-21v23 M100-80h21v23 M-100 133h-21v-23 M100 133h21v-23" fill="none" stroke="#b6a7a4" stroke-width="1.5"/>
+    <circle cx="0" cy="-55" r="17" fill="none" stroke="#8b6f79" stroke-width="2.5"/>
+    <line x1="0" y1="-22" x2="-28" y2="-18" stroke="#8b6f79" stroke-width="2.5" stroke-linecap="round"/><line x1="0" y1="-22" x2="28" y2="-18" stroke="#8b6f79" stroke-width="2.5" stroke-linecap="round"/><line x1="-28" y1="-18" x2="-52" y2="12" stroke="#8b6f79" stroke-width="2.5" stroke-linecap="round"/><line x1="-52" y1="12" x2="-73" y2="-12" stroke="#8b6f79" stroke-width="2.5" stroke-linecap="round"/><line x1="28" y1="-18" x2="50" y2="5" stroke="#8b6f79" stroke-width="2.5" stroke-linecap="round"/><line x1="50" y1="5" x2="72" y2="-32" stroke="#8b6f79" stroke-width="2.5" stroke-linecap="round"/><line x1="0" y1="-22" x2="0" y2="45" stroke="#8b6f79" stroke-width="2.5" stroke-linecap="round"/><line x1="0" y1="45" x2="-20" y2="42" stroke="#8b6f79" stroke-width="2.5" stroke-linecap="round"/><line x1="0" y1="45" x2="20" y2="42" stroke="#8b6f79" stroke-width="2.5" stroke-linecap="round"/><line x1="-20" y1="42" x2="-24" y2="85" stroke="#8b6f79" stroke-width="2.5" stroke-linecap="round"/><line x1="-24" y1="85" x2="-43" y2="119" stroke="#8b6f79" stroke-width="2.5" stroke-linecap="round"/><line x1="20" y1="42" x2="34" y2="82" stroke="#8b6f79" stroke-width="2.5" stroke-linecap="round"/><line x1="34" y1="82" x2="52" y2="113" stroke="#8b6f79" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="0" cy="-22" r="4" fill="#f4efe7" stroke="#8b6f79" stroke-width="2"/><circle cx="-28" cy="-18" r="4" fill="#f4efe7" stroke="#8b6f79" stroke-width="2"/><circle cx="28" cy="-18" r="4" fill="#f4efe7" stroke="#8b6f79" stroke-width="2"/><circle cx="-52" cy="12" r="4" fill="#f4efe7" stroke="#8b6f79" stroke-width="2"/><circle cx="-73" cy="-12" r="6" fill="#332f35" stroke="#8b6f79" stroke-width="2"/><circle cx="50" cy="5" r="4" fill="#f4efe7" stroke="#8b6f79" stroke-width="2"/><circle cx="72" cy="-32" r="6" fill="#332f35" stroke="#8b6f79" stroke-width="2"/><circle cx="0" cy="45" r="4" fill="#f4efe7" stroke="#8b6f79" stroke-width="2"/><circle cx="-20" cy="42" r="4" fill="#f4efe7" stroke="#8b6f79" stroke-width="2"/><circle cx="20" cy="42" r="4" fill="#f4efe7" stroke="#8b6f79" stroke-width="2"/><circle cx="-24" cy="85" r="4" fill="#f4efe7" stroke="#8b6f79" stroke-width="2"/><circle cx="34" cy="82" r="4" fill="#f4efe7" stroke="#8b6f79" stroke-width="2"/><circle cx="-43" cy="119" r="4" fill="#f4efe7" stroke="#8b6f79" stroke-width="2"/><circle cx="52" cy="113" r="4" fill="#f4efe7" stroke="#8b6f79" stroke-width="2"/>
+    <circle cx="72" cy="-32" r="14" fill="none" stroke="#9b7d80" opacity=".7"/>
+  </g>
+  <text x="28" y="390" fill="#8b6f79" font-family="Georgia,serif" font-size="13" letter-spacing="1">不只用键盘回答  /  MEDIAPIPE · FLASK</text>
 </svg>
