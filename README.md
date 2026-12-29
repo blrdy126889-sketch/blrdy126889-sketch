@@ -27,7 +27,7 @@
 
 让身体动作成为输入。摄像头识别用户录入的姿势，用动作完成选项选择与答题；Flask 后端管理题库、成绩与用户。
 
-<p><a href="https://github.com/blrdy126889-sketch/Motion-Controlled-Quiz-System"><img src="./motion-quiz-art.png" width="100%" alt="一只手以连续动作伸向四张抽象答题卡，细线标记动作轨迹" /></a></p>
+<p><a href="https://github.com/blrdy126889-sketch/Motion-Controlled-Quiz-System"><img src="./motion-quiz-art.jpg" width="100%" alt="一只手以连续动作伸向四张抽象答题卡，细线标记动作轨迹" /></a></p>
 
 <sub>MediaPipe · JavaScript · Python · Flask</sub>
 
@@ -37,7 +37,10 @@
 
 #### [心栖地 · MindHaven ↗](https://github.com/blrdy126889-sketch/mindhaven)
 
-情绪日记记下当下，RAG 从历史记录里找回有关的片段，CBT 式提问帮助重新审视想法。<br />
+让对话记得你的过去。情绪日记记下当下，RAG 从历史记录里找回有关的片段，CBT 式提问帮助重新审视想法。
+
+<p><a href="https://github.com/blrdy126889-sketch/mindhaven"><img src="./mindhaven-art.jpg" width="100%" alt="一位女性在空白日记上书写，细线连接起漂浮的纸张片段" /></a></p>
+
 <sub>Spring Boot · RAG · Milvus · Redis · RabbitMQ</sub>
 
 ---
@@ -46,10 +49,15 @@
 
 #### [制度文档智能检索与问答 ↗](https://github.com/blrdy126889-sketch/Smart-Search-and-Q-A-for-System-Documents)
 
-关键词与语义双路检索找到相关片段；流式回答附上来源，读者可以沿引用回到文档原文。<br />
+让每个回答都能回到原文。关键词与语义双路检索找到相关片段；流式回答附上来源，读者可以沿引用回到文档原文。
+
+<p><a href="https://github.com/blrdy126889-sketch/Smart-Search-and-Q-A-for-System-Documents"><img src="./document-search-art.jpg" width="100%" alt="一条细线将摘出的片段连回层叠的原始文档" /></a></p>
+
 <sub>Vue 3 · Spring Boot · BM25 · 向量检索</sub>
 
 <!-- projects:end -->
+
+其余是些随手做的小工具和实验，收在 [仓库列表](https://github.com/blrdy126889-sketch?tab=repositories)。
 
 ### 个人网站
 
