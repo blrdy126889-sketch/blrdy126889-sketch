@@ -5,24 +5,42 @@
   </picture>
 </div>
 
+<p align="center"><strong>2027 届计算机科学与技术本科生 · 求职方向：AI 应用后端开发</strong></p>
+
 <p align="center">
-  <a href="#关于我">关于我</a>　·　
-  <a href="#作品选页">作品</a>　·　
-  <a href="#写在代码之外">文字</a>　·　
-  <a href="#个人网站">个人网站</a>
+  <a href="#about">关于我</a>　·　
+  <a href="#works">代表作品</a>　·　
+  <a href="#skills">技术与实践</a>　·　
+  <a href="#more">更多作品与文字</a>
 </p>
 
 <br />
 
-我喜欢把模糊的感受，写成可以使用的界面；把散落的信息，整理成可以追溯的答案。代码对我来说，也是理解世界的一种方式。
+我喜欢把一个模糊的问题，做成能运行、能解释、也能被人使用的系统。现在最关注的是 AI 能力进入真实应用后的后端工作：**怎样找回有用的上下文，怎样让答案回到来源，怎样在调用失败时保持服务可靠。**
 
-### 关于我
+在这里，我放了三件作品和一些技术笔记。它们也是我向你介绍自己的方式。
 
-我喜欢那些还没有被说清楚的问题：情绪该怎样被温柔地接住，答案从哪里来，交互能不能让人真正参与。写程序的过程，是把这些问题一点点变成可以触摸、可以使用的东西。
+<div align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/thread-still.svg" />
+    <img src="./assets/thread.gif" width="100%" alt="一条细线在三个节点之间缓缓往返" />
+  </picture>
+</div>
 
-我在意细节，也在意分寸。好的界面不必替人表达一切；好的回答应该留下核对的路径；好的技术，最终要回到使用它的人身上。
+<a name="about"></a>
+## 关于我
 
-### 作品选页
+我正在读计算机科学与技术，做过后端开发实习，也持续做 AI 应用和信息检索相关的项目。实习中的体感答题系统涉及从姿势识别到题库、成绩与权限的完整链路；另外两件作品让我继续处理 RAG、向量检索、异步任务和可追溯的问答。
+
+我愿意处理系统里那些不太显眼、却会影响使用体验的部分：数据如何流转，失败后怎样恢复，不同用户的信息如何隔离，生成的回答能否找到依据。界面和文字同样重要，因为它们决定了这些能力最终如何被理解。
+
+<a name="works"></a>
+## 代表作品
+
+三件作品分别来自交互、个人记录和知识检索。我把可以核对的实现写在图片下方，点击图片可以直接进入仓库。
+
+<details>
+<summary>先看三件作品的速览</summary>
 
 <!-- projects:start -->
 
@@ -34,28 +52,106 @@
 
 <!-- projects:end -->
 
-这些项目用到了 Java、Spring Boot、Vue 3、Python / Flask，也让我继续探索 MediaPipe、RAG 与信息检索。其余的小工具和实验收在 [仓库列表](https://github.com/blrdy126889-sketch?tab=repositories)。
+</details>
 
-### 我偏爱的尺度
+### 01 / 体感答题 · Motion Quiz
 
-**留白** · 在情绪相关的产品里，允许表达慢一点。不必把每个瞬间都变成数字。
+**后端开发实习项目 · Python / Flask / MediaPipe**
 
-**凭据** · 在问答里，让答案带着出处出现。流畅值得欣赏，可信才值得依赖。
+<a href="https://github.com/blrdy126889-sketch/Motion-Controlled-Quiz-System"><img src="./assets/motion-quiz-art.jpg" width="100%" alt="连续的手部动作伸向几张几何纸片，表现以姿势选择答案" /></a>
 
-**参与** · 在交互里，尝试让身体动作也成为一种语言，让使用者走进作品，而不只是旁观。
+<p align="right"><sub>作品意象图 · 点击查看项目</sub></p>
 
-### 写在代码之外
+这个系统让用户先录入自己的姿势，再通过摄像头识别动作来选择答案。与普通答题页面相比，它需要同时处理实时识别、动作到选项的映射，以及题库和成绩的后端流程。
 
-项目记录我做了什么；[随笔](https://blog.csdn.net/2403_82491400?type=blog)留给那些还在思考的问题。写下来，是为了把仓促的判断放慢一点。
+我在项目中围绕姿势匹配和服务端功能展开开发：前端用 MediaPipe Pose Landmarker 获取骨骼点，后端用 Flask 提供用户、题库、答题和成绩接口。这个经历让我同时考虑交互是否自然、系统是否稳定。
 
-### 个人网站
+**[查看仓库与运行说明 ↗](https://github.com/blrdy126889-sketch/Motion-Controlled-Quiz-System)**
 
-正在筹备。以后这里会收纳更完整的作品过程，也放一些不急着得出结论的文字。
+<details>
+<summary>展开实现细节 · 姿势匹配与题库服务</summary>
+
+- 支持录入个人姿势样本，并把识别结果映射到答题选项。
+- 后端提供认证、用户、题库、答题和成绩接口，记录得分与历史成绩。
+- 项目仓库附有本地运行方式和所需的摄像头授权说明。
+
+</details>
+
+<br />
+
+### 02 / 心栖地 · MindHaven
+
+**AI 应用后端项目 · Spring Boot / Milvus / RAG**
+
+<a href="https://github.com/blrdy126889-sketch/mindhaven"><img src="./assets/mindhaven-art.jpg" width="100%" alt="手绘风格的女孩在纸本上写字，纸页与线条连接起回忆" /></a>
+
+<p align="right"><sub>作品意象图 · 点击查看项目</sub></p>
+
+心栖地把情绪日记、历史对话和当前交流连接起来。新的对话出现时，系统会检索相关记录，为回应提供上下文；CBT 式提问帮助使用者整理思路。
+
+我在这个项目里重点处理“记忆怎样被可靠地找回来”：使用 Milvus 做日记语义检索，用用户条件隔离检索范围，并通过 Redis 缓存与 RabbitMQ 异步处理减少重复工作。对我来说，AI 应用后端的价值就在这些细节里：让模型拿到合适的上下文，也让数据按预期流动。
+
+**[查看仓库与实现 ↗](https://github.com/blrdy126889-sketch/mindhaven)**
+
+<details>
+<summary>展开实现细节 · 记忆检索与异步处理</summary>
+
+- 日记和历史内容进入语义检索链路，相关片段被放回当前对话。
+- 向量检索按用户范围过滤；热点查询使用缓存，向量化任务异步处理。
+- 后端同时处理对话、日记、用户数据与服务接口。
+
+</details>
+
+<br />
+
+### 03 / 制度文档智能检索与问答
+
+**RAG 检索项目 · Spring Boot / Vue 3 / 混合检索**
+
+<a href="https://github.com/blrdy126889-sketch/Smart-Search-and-Q-A-for-System-Documents"><img src="./assets/document-search-art.jpg" width="100%" alt="一张线索纸片与层叠文档由细线相连，象征从问题回到原文" /></a>
+
+<p align="right"><sub>作品意象图 · 点击查看项目</sub></p>
+
+面对制度文档，难点常常是确认答案究竟来自哪一页。这个项目让关键词检索和语义检索并行找原文，再用检索到的内容支持流式问答，并在回答里标注引用。
+
+我关注的不只是“能答出来”，还有“答完之后能不能核对”。因此系统同时处理文档上传、切片与检索，也保留分类、审核、版本和权限流程，让进入知识库的内容有清楚的来路。
+
+**[查看仓库与系统说明 ↗](https://github.com/blrdy126889-sketch/Smart-Search-and-Q-A-for-System-Documents)**
+
+<details>
+<summary>展开实现细节 · 双路检索与来源引用</summary>
+
+- BM25 关键词检索与语义向量检索双路召回，融合后提供问答上下文。
+- SSE 流式返回回答，并用引用标记连接到文档原文。
+- 文档管理覆盖上传、审核、版本和分类权限。
+
+</details>
+
+<a name="skills"></a>
+## 技术与实践
+
+| 方向 | 我在项目中使用的技术 |
+| :--- | :--- |
+| 后端开发 | Java、Spring Boot、Python、Flask、RESTful API |
+| AI 应用与检索 | RAG、Embedding、Milvus、BM25、语义检索、SSE |
+| 数据与工程 | MySQL、Redis、RabbitMQ、Docker、Git |
+| 前端协作 | Vue 3、浏览器摄像头与 MediaPipe |
+
+我的习惯是先把一条完整链路跑通，再处理它在真实使用中会遇到的边界：请求失败怎么办，异步任务如何补偿，信息怎样隔离，结果如何解释。做项目时，我也会把运行方式和关键设计写进仓库，方便别人继续读下去。
+
+更多小工具与实验在 [仓库列表 ↗](https://github.com/blrdy126889-sketch?tab=repositories)。
+
+<a name="more"></a>
+## 更多作品与文字
+
+我会把学到的技术和做项目时遇到的问题写下来。你可以从 [技术笔记 ↗](https://blog.csdn.net/2403_82491400?type=blog)了解我的思考过程，也可以直接打开上面的项目仓库看实现。
+
+这个主页还会继续更新。新项目、遇到的问题，以及值得认真记录的细节，都会慢慢放进来。
 
 ---
+
+<p align="center"><sub>BlrDy · 让想法落地，也让答案有据可查。</sub></p>
 
 <p align="center">
   <a href="https://hits.sh/github.com/blrdy126889-sketch/"><img src="https://hits.sh/github.com/blrdy126889-sketch.svg?label=PAGE%20VIEWS&color=8b6f79&style=flat-square" alt="主页浏览次数与趋势" /></a>
 </p>
-
-<p align="center"><sub>点击访客徽章可看计数趋势；单个项目的独立访客与来源见仓库 Insights → Traffic。</sub></p>

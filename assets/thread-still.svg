@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 112" role="img" aria-labelledby="title desc">
+  <title id="title">一条连接感受、交互与证据的线</title>
+  <desc id="desc">浅色纸面上，一条细线串起三个节点。</desc>
+  <rect width="720" height="112" fill="#faf8f5"/>
+  <path d="M42 55 C130 49 190 76 270 67 S385 44 465 49 S575 40 678 55" fill="none" stroke="#d2c5c2" stroke-width="2"/>
+  <g fill="#faf8f5" stroke="#e8ded8" stroke-width="5">
+    <circle cx="140" cy="58" r="9"/><circle cx="360" cy="56" r="9"/><circle cx="580" cy="48" r="9"/>
+  </g>
+  <g fill="#4d4348">
+    <circle cx="140" cy="58" r="3"/><circle cx="360" cy="56" r="3"/><circle cx="580" cy="48" r="3"/>
+  </g>
+  <circle cx="42" cy="55" r="5" fill="#774654"/>
+</svg>
