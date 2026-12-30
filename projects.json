@@ -2,34 +2,25 @@
   {
     "number": "01",
     "name": "体感答题 · Motion Quiz",
-    "eyebrow": "不只用键盘回答",
-    "caption": "让身体动作成为输入",
-    "visual": "motion-quiz-art.jpg",
-    "visualAlt": "一只手以连续动作伸向四张抽象答题卡，细线标记动作轨迹",
     "url": "https://github.com/blrdy126889-sketch/Motion-Controlled-Quiz-System",
-    "description": "摄像头识别用户录入的姿势，用动作完成选项选择与答题；Flask 后端管理题库、成绩与用户。",
+    "lead": "让身体参与回答。",
+    "description": "摄像头识别用户录入的姿势，以动作完成选项选择和答题；Flask 后端管理题库、成绩与用户。",
     "stack": "MediaPipe · JavaScript · Python · Flask"
   },
   {
     "number": "02",
     "name": "心栖地 · MindHaven",
-    "eyebrow": "给情绪留一页",
-    "caption": "让对话记得你的过去",
-    "visual": "mindhaven-art.jpg",
-    "visualAlt": "一位女性在空白日记上书写，细线连接起漂浮的纸张片段",
     "url": "https://github.com/blrdy126889-sketch/mindhaven",
-    "description": "情绪日记记下当下，RAG 从历史记录里找回有关的片段，CBT 式提问帮助重新审视想法。",
+    "lead": "情绪不必在下一次对话里归零。",
+    "description": "情绪日记记下当下，RAG 从历史记录中找回相关片段，CBT 式提问帮助重新审视想法。",
     "stack": "Spring Boot · RAG · Milvus · Redis · RabbitMQ"
   },
   {
     "number": "03",
     "name": "制度文档智能检索与问答",
-    "eyebrow": "让答案有来处",
-    "caption": "让每个回答都能回到原文",
-    "visual": "document-search-art.jpg",
-    "visualAlt": "一条细线将摘出的片段连回层叠的原始文档",
     "url": "https://github.com/blrdy126889-sketch/Smart-Search-and-Q-A-for-System-Documents",
-    "description": "关键词与语义双路检索找到相关片段；流式回答附上来源，读者可以沿引用回到文档原文。",
+    "lead": "答案应该带着出处回来。",
+    "description": "关键词与语义双路检索定位文档片段，流式回答附上来源，读者可以沿引用回到原文。",
     "stack": "Vue 3 · Spring Boot · BM25 · 向量检索"
   }
 ]
