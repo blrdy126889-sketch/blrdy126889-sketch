@@ -37,7 +37,6 @@
 
 <p align="center">
   <a href="https://hits.sh/github.com/blrdy126889-sketch/"><img src="https://hits.sh/github.com/blrdy126889-sketch.svg?label=PAGE%20VIEWS&color=8b6f79&style=flat-square" alt="主页浏览次数与趋势" /></a>
-  <a href="https://github.com/blrdy126889-sketch?tab=followers"><img src="https://img.shields.io/github/followers/blrdy126889-sketch?label=FOLLOWERS&style=flat-square&color=8b6f79" alt="GitHub 关注者数量" /></a>
 </p>
 
 <p align="center"><sub>点击访客徽章可看计数趋势；单个项目的独立访客与来源见仓库 Insights → Traffic。</sub></p>
