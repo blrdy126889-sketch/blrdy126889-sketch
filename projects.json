@@ -1,26 +1,17 @@
 [
   {
-    "number": "01",
     "name": "体感答题 · Motion Quiz",
     "url": "https://github.com/blrdy126889-sketch/Motion-Controlled-Quiz-System",
-    "lead": "让身体参与回答。",
-    "description": "摄像头识别用户录入的姿势，以动作完成选项选择和答题；Flask 后端管理题库、成绩与用户。",
-    "stack": "MediaPipe · JavaScript · Python · Flask"
+    "description": "摄像头识别用户录入的姿势，让身体动作完成选项选择与答题；Flask 管理题库、成绩与用户。"
   },
   {
-    "number": "02",
     "name": "心栖地 · MindHaven",
     "url": "https://github.com/blrdy126889-sketch/mindhaven",
-    "lead": "情绪不必在下一次对话里归零。",
-    "description": "情绪日记记下当下，RAG 从历史记录中找回相关片段，CBT 式提问帮助重新审视想法。",
-    "stack": "Spring Boot · RAG · Milvus · Redis · RabbitMQ"
+    "description": "情绪日记留下当下的线索，RAG 找回过往记录中的相关片段，CBT 式提问让下一次对话有上下文。"
   },
   {
-    "number": "03",
     "name": "制度文档智能检索与问答",
     "url": "https://github.com/blrdy126889-sketch/Smart-Search-and-Q-A-for-System-Documents",
-    "lead": "答案应该带着出处回来。",
-    "description": "关键词与语义双路检索定位文档片段，流式回答附上来源，读者可以沿引用回到原文。",
-    "stack": "Vue 3 · Spring Boot · BM25 · 向量检索"
+    "description": "关键词与语义检索一起定位原文，流式回答附上引用，让每个答案都能被核对。"
   }
 ]

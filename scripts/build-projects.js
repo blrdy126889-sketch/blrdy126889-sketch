@@ -9,18 +9,14 @@ if (!Array.isArray(projects) || !projects.length) {
 
 const escape = (value) => String(value).replace(/[&<>"']/g, (char) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char]);
 for (const item of projects) {
-  for (const key of ['number', 'name', 'url', 'lead', 'description', 'stack']) {
+  for (const key of ['name', 'url', 'description']) {
     if (typeof item[key] !== 'string' || !item[key].trim()) throw new Error(`Missing ${key} in project ${item.number || '?'}`);
   }
   if (!item.url.startsWith('https://github.com/')) throw new Error(`Invalid URL: ${item.url}`);
 }
 
 function mainItem(item) {
-  return `#### ${escape(item.number)} / [${escape(item.name)} ↗](${item.url})
-
-**${escape(item.lead)}** ${escape(item.description)}
-
-<sub>${escape(item.stack)}</sub>`;
+  return `**[${escape(item.name)} ↗](${item.url})**　${escape(item.description)}`;
 }
 
 const pieces = projects.map(mainItem);

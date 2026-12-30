@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 330" role="img" aria-labelledby="title desc">
+  <title id="title">BlrDy</title>
+  <desc id="desc">在逻辑与想象之间，认真做一些有温度的东西。</desc>
+  <rect width="700" height="330" fill="#faf8f5"/>
+  <text x="350" y="147" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="112" letter-spacing="-6" fill="#332f35">BlrDy<tspan fill="#9b7d80">.</tspan></text>
+  <path d="M236 181h228" stroke="#bba9a8" stroke-width="1"/>
+  <text x="350" y="230" text-anchor="middle" font-family="'Noto Serif CJK SC', 'Songti SC', SimSun, serif" font-size="29" letter-spacing="1" fill="#534a50">在逻辑与想象之间</text>
+  <text x="350" y="277" text-anchor="middle" font-family="'Noto Serif CJK SC', 'Songti SC', SimSun, serif" font-size="29" letter-spacing="1" fill="#534a50">认真做一些有温度的东西</text>
+</svg>

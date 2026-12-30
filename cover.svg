@@ -1,19 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 230" role="img" aria-labelledby="title desc">
-  <title id="title">BlrDy — a small atlas of ideas</title>
-  <desc id="desc">A cream editorial cover with ink typography and generous empty space.</desc>
-  <defs>
-    <pattern id="paper" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r=".55" fill="#d8c9bb" opacity=".42"/>
-    </pattern>
-    <clipPath id="frame"><rect width="1200" height="230" rx="16"/></clipPath>
-  </defs>
-  <g clip-path="url(#frame)">
-    <rect width="1200" height="230" fill="#f4efe7"/>
-    <rect width="1200" height="230" fill="url(#paper)"/>
-    <path d="M35 29h1130v172H35z" fill="none" stroke="#c4b4aa" stroke-width="1"/>
-    <path d="M63 52h210" stroke="#9b7d80" stroke-width="1"/>
-    <text x="64" y="76" font-family="Georgia,serif" font-size="13" letter-spacing="4" fill="#8b6f79">NOTES FROM A CURIOUS MIND</text>
-    <text x="60" y="159" font-family="Georgia,serif" font-size="94" font-weight="normal" letter-spacing="-6" fill="#332f35">BlrDy<tspan fill="#9b7d80">.</tspan></text>
-    <text x="64" y="188" font-family="Georgia,serif" font-size="17" font-style="italic" fill="#6f6265">a small atlas of ideas, interfaces &amp; in-betweens</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
+  <title id="title">BlrDy</title>
+  <desc id="desc">在逻辑与想象之间，认真做一些有温度的东西。</desc>
+  <rect width="1200" height="280" fill="#faf8f5"/>
+  <text x="600" y="150" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="128" letter-spacing="-7" fill="#332f35">BlrDy<tspan fill="#9b7d80">.</tspan></text>
+  <path d="M476 181h248" stroke="#bba9a8" stroke-width="1"/>
+  <text x="600" y="226" text-anchor="middle" font-family="'Noto Serif CJK SC', 'Songti SC', SimSun, serif" font-size="27" letter-spacing="2" fill="#534a50">在逻辑与想象之间，认真做一些有温度的东西</text>
 </svg>
