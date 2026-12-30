@@ -19,7 +19,7 @@ for (const item of projects) {
 }
 
 function image(item) {
-  return `\n\n<p><a href="${escape(item.url)}"><img src="./${escape(item.visual)}" width="100%" alt="${escape(item.visualAlt)}" /></a></p>`;
+  return `\n\n<p align="center"><a href="${escape(item.url)}"><img src="./${escape(item.visual)}" width="360" alt="${escape(item.visualAlt)}" /></a></p>`;
 }
 
 function mainItem(item) {
