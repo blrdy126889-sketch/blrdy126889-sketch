@@ -5,7 +5,7 @@
   </picture>
 </div>
 
-<p align="center"><strong>2027 届计算机科学与技术本科生 · 求职方向：AI 应用后端开发</strong></p>
+<p align="center"><strong>计算机科学与技术 · AI 应用后端开发</strong></p>
 
 <p align="center">
   <a href="#works">作品</a>　·　
@@ -102,7 +102,7 @@
 
 ---
 
-<p align="center"><sub>BlrDy · 让想法落地，也让答案有据可查。</sub></p>
+<p align="center"><sub>BlrDy · 谢谢你来看我。</sub></p>
 
 <p align="center">
   <a href="https://hits.sh/github.com/blrdy126889-sketch/"><img src="https://hits.sh/github.com/blrdy126889-sketch.svg?label=PAGE%20VIEWS&color=8b6f79&style=flat-square" alt="主页浏览次数与趋势" /></a>
