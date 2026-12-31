@@ -31,8 +31,8 @@ const thread = Array.from({ length: 81 }, (_, i) => {
 // Seven narrow, slightly uneven petals are drawn like a botanical ink study.
 function flower(x, opening, variant) {
   const bloom = ease(clamp(opening));
-  const scale = 0.36 + 0.64 * bloom;
-  const opacity = (0.53 + 0.43 * bloom).toFixed(3);
+  const scale = 0.43 + 0.57 * bloom;
+  const opacity = (0.68 + 0.28 * bloom).toFixed(3);
   const angleOffsets = [-3, 4, -2, 5, -5, 2, -1];
   const lengths = [1.02, 0.93, 1.08, 0.97, 1.04, 0.95, 1.05];
   const widths = [0.98, 1.06, 0.92, 1.03, 0.96, 1.05, 0.94];
@@ -40,7 +40,7 @@ function flower(x, opening, variant) {
     const n = (i + variant * 2) % 7;
     const angle = i * 360 / 7 + angleOffsets[n];
     return `<g transform="rotate(${angle.toFixed(2)}) scale(${widths[n]} ${lengths[n]})">
-      <path d="M0 -2.5 C-5.8 -8.6 -10.7 -22.3 -7.2 -34.4 C-5.4 -40.5 -1.1 -42.5 1.8 -38.3 C8.5 -29.5 8.8 -14.2 0 -2.5Z" fill="url(#petalWash)" stroke="#aa8490" stroke-width="1.15" stroke-linejoin="round"/>
+      <path d="M0 -2.5 C-5.8 -8.6 -10.7 -22.3 -7.2 -34.4 C-5.4 -40.5 -1.1 -42.5 1.8 -38.3 C8.5 -29.5 8.8 -14.2 0 -2.5Z" fill="url(#petalWash)" stroke="#9d7783" stroke-width="1.15" stroke-linejoin="round"/>
       <path d="M0 -7.5 C-1.3 -15.0 -0.8 -26.0 -1.2 -35.5" fill="none" stroke="#d2b4be" stroke-width="0.8" stroke-linecap="round"/>
     </g>`;
   }).join('');
@@ -70,7 +70,7 @@ function addRamp(target, steps) {
 }
 addRamp([213, 198, 202], 18); // branch
 addRamp([249, 238, 242], 16); // petal wash
-addRamp([170, 132, 144], 30); // contour
+addRamp([157, 119, 131], 30); // contour
 addRamp([210, 180, 190], 20); // vein
 addRamp([98, 67, 79], 36);   // moving center
 while (palette.length < 128) palette.push([255, 255, 255]);

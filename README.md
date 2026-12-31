@@ -52,7 +52,7 @@
 
 <p><sub>04 / PERSONAL SITE</sub><br />
 <strong><a href="https://github.com/blrdy126889-sketch/ZZX-blog">ZZX Blog ↗</a></strong><br />
-一个用了水豚噜噜主题颜色的个人技术博客。我喜欢让记录技术的地方，也有自己的表情。</p>
+我给这个技术博客用了水豚噜噜的配色。写代码，也给记录它的地方留一点性格。</p>
 
 <p><sub>05 / VISUAL EXPERIMENTS</sub><br />
 <strong>YOLO / OpenCV</strong><br />
