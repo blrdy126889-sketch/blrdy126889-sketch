@@ -7,6 +7,7 @@ const groups = [
   ['AI', ['RAG', 'Embedding', 'Milvus', 'BM25', 'SSE']],
   ['DATA', ['MySQL', 'Redis', 'RabbitMQ', 'Docker', 'Git']],
   ['UI', ['Vue 3', 'MediaPipe']],
+  ['VISION', ['YOLO', 'OpenCV']],
 ];
 const folder = path.join(__dirname, '..', 'assets', 'tech-badges');
 fs.mkdirSync(folder, { recursive: true });

@@ -1,17 +1,26 @@
 [
   {
-    "name": "体感答题 · Motion Quiz",
-    "url": "https://github.com/blrdy126889-sketch/Motion-Controlled-Quiz-System",
-    "description": "摄像头识别用户录入的姿势，让身体动作完成选项选择与答题；Flask 管理题库、成绩与用户。"
-  },
-  {
     "name": "心栖地 · MindHaven",
     "url": "https://github.com/blrdy126889-sketch/mindhaven",
-    "description": "情绪日记留下当下的线索，RAG 找回过往记录中的相关片段，CBT 式提问让下一次对话有上下文。"
+    "description": "把日记和对话接起来，让记忆成为回答的上下文。",
+    "image": "./assets/mindhaven-art.jpg",
+    "alt": "女孩在纸本上写字，纸页与线条连接起回忆",
+    "label": "01 / MEMORY"
+  },
+  {
+    "name": "体感答题 · Motion Quiz",
+    "url": "https://github.com/blrdy126889-sketch/Motion-Controlled-Quiz-System",
+    "description": "让摄像头识别姿势，用身体动作完成答题。",
+    "image": "./assets/motion-quiz-art.jpg",
+    "alt": "手部动作伸向几张几何纸片，表现以姿势选择答案",
+    "label": "02 / INTERACTION"
   },
   {
     "name": "制度文档智能检索与问答",
     "url": "https://github.com/blrdy126889-sketch/Smart-Search-and-Q-A-for-System-Documents",
-    "description": "关键词与语义检索一起定位原文，流式回答附上引用，让每个答案都能被核对。"
+    "description": "让关键词和语义检索一起工作，把回答带回原文。",
+    "image": "./assets/document-search-art.jpg",
+    "alt": "线索纸片与层叠文档相连，象征从问题回到原文",
+    "label": "03 / SEARCH"
   }
 ]
