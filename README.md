@@ -23,7 +23,7 @@
 <div align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/thread-still.svg" />
-    <img src="./assets/thread.gif" width="100%" alt="一条细线在三个节点之间缓缓往返" />
+    <img src="./assets/thread.gif" width="100%" alt="圆点沿细线缓慢移动，停在每朵花的花心时花瓣依次舒展" />
   </picture>
 </div>
 
@@ -130,12 +130,44 @@
 <a name="skills"></a>
 ## 技术与实践
 
-| 方向 | 我在项目中使用的技术 |
-| :--- | :--- |
-| 后端开发 | Java、Spring Boot、Python、Flask、RESTful API |
-| AI 应用与检索 | RAG、Embedding、Milvus、BM25、语义检索、SSE |
-| 数据与工程 | MySQL、Redis、RabbitMQ、Docker、Git |
-| 前端协作 | Vue 3、浏览器摄像头与 MediaPipe |
+<p><strong>后端服务</strong><br />
+  <img src="./assets/tech-badges/backend-java.svg" alt="后端服务：Java" />
+  <img src="./assets/tech-badges/backend-spring-boot.svg" alt="后端服务：Spring Boot" />
+  <img src="./assets/tech-badges/backend-python.svg" alt="后端服务：Python" />
+  <img src="./assets/tech-badges/backend-flask.svg" alt="后端服务：Flask" />
+  <img src="./assets/tech-badges/backend-rest-api.svg" alt="后端服务：REST API" />
+</p>
+
+<p><strong>AI 应用与检索</strong><br />
+  <img src="./assets/tech-badges/ai-rag.svg" alt="AI 应用与检索：RAG" />
+  <img src="./assets/tech-badges/ai-embedding.svg" alt="AI 应用与检索：Embedding" />
+  <img src="./assets/tech-badges/ai-milvus.svg" alt="AI 应用与检索：Milvus" />
+  <img src="./assets/tech-badges/ai-bm25.svg" alt="AI 应用与检索：BM25" />
+  <img src="./assets/tech-badges/ai-sse.svg" alt="AI 应用与检索：SSE" />
+</p>
+
+<p><strong>数据与工程</strong><br />
+  <img src="./assets/tech-badges/data-mysql.svg" alt="数据与工程：MySQL" />
+  <img src="./assets/tech-badges/data-redis.svg" alt="数据与工程：Redis" />
+  <img src="./assets/tech-badges/data-rabbitmq.svg" alt="数据与工程：RabbitMQ" />
+  <img src="./assets/tech-badges/data-docker.svg" alt="数据与工程：Docker" />
+  <img src="./assets/tech-badges/data-git.svg" alt="数据与工程：Git" />
+</p>
+
+<p><strong>前端协作</strong><br />
+  <img src="./assets/tech-badges/ui-vue-3.svg" alt="前端协作：Vue 3" />
+  <img src="./assets/tech-badges/ui-mediapipe.svg" alt="前端协作：MediaPipe" />
+</p>
+
+<details>
+<summary>展开可复制的技术清单</summary>
+
+- **后端服务：** Java、Spring Boot、Python、Flask、RESTful API
+- **AI 应用与检索：** RAG、Embedding、Milvus、BM25、语义检索、SSE
+- **数据与工程：** MySQL、Redis、RabbitMQ、Docker、Git
+- **前端协作：** Vue 3、浏览器摄像头与 MediaPipe
+
+</details>
 
 我的习惯是先把一条完整链路跑通，再处理它在真实使用中会遇到的边界：请求失败怎么办，异步任务如何补偿，信息怎样隔离，结果如何解释。做项目时，我也会把运行方式和关键设计写进仓库，方便别人继续读下去。
 
